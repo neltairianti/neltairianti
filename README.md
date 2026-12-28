@@ -1,6 +1,6 @@
 <!-- Soft pink × baby blue profile for neltairianti -->
 <p align="center">
-  <img src="./assets/pastel-coding-hero.svg" width="100%" alt="Nelta Irianti — Full-Stack Developer. Animated pastel illustration of a girl coding at her laptop." />
+  <img src="./assets/orbit.svg" width="100%" alt="Nelta Irianti — Full-Stack Developer. Animated pastel illustration of a hijab-wearing astronaut coding among pastel planets." />
 </p>
 
 <p align="center">
@@ -24,7 +24,7 @@ from frontend interfaces to backend features.
 
 ---
 
-<h2 align="center">🎀 Tech stack & tools</h2>
+<img src="./assets/bubbles.svg" width="100%" alt="Tech stack — Laravel, React, Next.js, Go, Docker and MySQL" />
 
 <p align="center"><strong>Backend &amp; database</strong></p>
 
@@ -102,7 +102,9 @@ from frontend interfaces to backend features.
   <img src="https://streak-stats.demolab.com?user=neltairianti&hide_border=true&border_radius=14&background=F3EBFC&ring=D39BC7&fire=C681B0&currStreakLabel=886590&currStreakNum=5E4B67&sideNums=5E4B67&sideLabels=886590&dates=6C5C7F&stroke=D7C6EA" height="155" alt="GitHub contribution streak" />
 </p>
 
-<h3 align="center">🐍 A little animation for my contributions</h3>
+<img src="./assets/garden.svg" width="100%" alt="Illustrated contribution garden with fluttering butterflies" />
+
+<p align="center"><sub>Illustrated garden above · My GitHub contributions below</sub></p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/neltairianti/neltairianti/output/github-contribution-grid-snake.svg" alt="Animated contribution snake in pastel pink and blue" width="100%" />
