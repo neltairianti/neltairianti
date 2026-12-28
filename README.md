@@ -97,20 +97,7 @@ from frontend interfaces to backend features.
 <h2 align="center">⭐ My GitHub activity</h2>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=neltairianti&show_icons=true&hide_border=true&border_radius=14&bg_color=FFF1F7&title_color=895879&icon_color=BD78A7&text_color=5E4B67" height="158" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=neltairianti&layout=compact&hide_border=true&border_radius=14&bg_color=EDF6FF&title_color=55769A&text_color=52617D" height="158" alt="Most used languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=neltairianti&hide_border=true&border_radius=14&background=F3EBFC&ring=D39BC7&fire=C681B0&currStreakLabel=886590&currStreakNum=5E4B67&sideNums=5E4B67&sideLabels=886590&dates=6C5C7F&stroke=D7C6EA" height="155" alt="GitHub contribution streak" />
-</p>
-
-<img src="./assets/garden.svg" width="100%" alt="Illustrated contribution garden with fluttering butterflies" />
-
-<p align="center"><sub>Illustrated garden above · My GitHub contributions below</sub></p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/neltairianti/neltairianti/output/github-contribution-grid-snake.svg" alt="Animated contribution snake in pastel pink and blue" width="100%" />
+  <img src="https://raw.githubusercontent.com/neltairianti/neltairianti/output/pocket-console.svg" width="100%" alt="Pocket Console — GitHub contributions and streaks since 2024, with a 26-week activity graph" />
 </p>
 
 ---
