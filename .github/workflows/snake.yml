@@ -23,6 +23,91 @@ jobs:
           outputs: |
             dist/github-contribution-grid-snake.svg?color_snake=%23C278AD&color_dots=%23F0EAF6,%23DCEBFA,%23B9D8F4,%23E5B8D6,%23C497CC
 
+      - name: Render Pocket Console
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          node <<'NODE'
+          const fs = require('node:fs');
+          async function calendar(year) {
+            const query = `query($from: DateTime!, $to: DateTime!) {
+              user(login:"neltairianti") {
+                contributionsCollection(from:$from,to:$to) {
+                  contributionCalendar { weeks { contributionDays { date contributionCount } } }
+                }
+              }
+            }`;
+            const variables = {from: year+'-01-01T00:00:00Z', to:year+'-12-31T23:59:59Z'};
+            const res = await fetch('https://api.github.com/graphql', {
+              method:'POST', headers:{Authorization:'Bearer '+process.env.GITHUB_TOKEN,'Content-Type':'application/json'},
+              body:JSON.stringify({query,variables})
+            });
+            const json = await res.json();
+            if (!res.ok || json.errors) throw Error(JSON.stringify(json.errors || res.status));
+            return json.data.user.contributionsCollection.contributionCalendar.weeks.flatMap(w=>w.contributionDays);
+          }
+          async function generate() {
+            const today = new Date().toISOString().slice(0,10);
+            const days = new Map();
+            for(let y=2024;y<=Number(today.slice(0,4));y++){
+              for(const d of await calendar(y)) if(d.date<=today) days.set(d.date,d.contributionCount);
+            }
+            if(!days.size) throw Error('No calendar returned');
+            let total=0, streak=0, longest=0;
+            const date = t=>new Date(t).toISOString().slice(0,10);
+            const end=Date.parse(today), day=86400000;
+            for(let t=Date.UTC(2024,0,1); t<=end; t+=day){
+              const count=days.get(date(t))||0;
+              total+=count;
+              if(count) streak++; else if(t!==end) streak=0;
+              longest=Math.max(longest,streak);
+            }
+            const start=end-(new Date(end).getUTCDay()+25*7)*day;
+            let grid='';
+            for(let t=start,i=0;t<=end;t+=day,i++){
+              const n=days.get(date(t))||0;
+              const color=['#ede7f4','#b9dcfc','#9cb9f9','#d19ced','#fa83b9'][Math.min(4,n)];
+              grid+='<rect x="'+(214+Math.floor(i/7)*22)+'" y="'+(181+i%7*22)+'" width="18" height="18" rx="3" fill="'+color+'"><title>'+date(t)+' · '+n+'</title></rect>';
+            }
+            const stats=[[total,'Contributions'],[streak,'Current Streak'],[longest,'Longest Streak']].map(([v,label],i)=>
+              '<g transform="translate('+(309+i*190)+' 0)"><text y="120" font-size="52" font-weight="900">'+v+'</text><text y="151" font-size="19" font-weight="bold">'+label+'</text></g>').join('');
+            const svg=`<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="445" viewBox="0 0 1000 445">
+          <title>GitHub activity · ${total} contributions since 2024 · current streak ${streak} · longest streak ${longest} · last 26 weeks</title>
+          <style>
+          @keyframes tap{0%,36%,46%,100%{transform:translateY(0)}40%,43%{transform:translateY(7px)}}
+          @keyframes pulse{50%{opacity:.35}}
+          .a,.b{animation:tap 3s infinite}.b{animation-delay:1.5s}.led{animation:pulse 2s infinite}
+          @media(prefers-reduced-motion:reduce){g,circle,path{animation:none!important}}
+          </style>
+          <g stroke="#171638" stroke-width="8" stroke-linejoin="round">
+          <rect x="9" y="22" width="982" height="414" rx="104" fill="#d871ad"/>
+          <rect x="9" y="6" width="982" height="413" rx="104" fill="#ffb9da"/>
+          <path d="M37 100Q49 26 118 26H875Q940 26 957 76" stroke="#ffe7f4" stroke-linecap="round" fill="none"/>
+          <rect x="174" y="42" width="652" height="342" rx="39" fill="#47426d"/>
+          <rect x="187" y="56" width="626" height="314" rx="30" fill="#fffaf1"/>
+          <path d="M71 150h46v46h43v45h-43v46H71v-46H28v-45h43Z" fill="#403959"/>
+          <circle cx="94" cy="219" r="12" fill="#171638"/>
+          <path d="M94 111C18 63 80 45 94 72C109 45 169 63 94 111Z" fill="#fff5ef" stroke-width="5"/>
+          <path d="M901 48l10 23 23 10-23 10-10 23-10-23-23-10 23-10Z" fill="#fff7d4" stroke-width="5"/>
+          <circle cx="930" cy="182" r="34" fill="#604984"/><circle cx="874" cy="260" r="34" fill="#884975"/>
+          <g class="a"><circle cx="930" cy="174" r="34" fill="#96d1ff"/><path d="M918 186l12-26 12 26m-20-8h16" fill="none" stroke-width="6"/></g>
+          <g class="b"><circle cx="874" cy="252" r="34" fill="#f987c2"/><path d="M866 239h10q15 7 0 13h-10 10q16 7 0 13h-10Z" stroke-width="5" fill="none"/></g>
+          <path d="M60 360l22-30m-2 30 22-30m-2 30 22-30m752 30 22-30m-2 30 22-30m-2 30 22-30" stroke-linecap="round"/>
+          </g>
+          <g fill="#19193b" text-anchor="middle" font-family="Verdana, sans-serif">
+          ${stats}
+          <path d="M404 80v73m190-73v73" stroke="#d8c6ea" stroke-width="3"/>
+          ${grid}
+          <text x="500" y="355" font-size="15" fill="#625478">Last 26 weeks · Updated ${today} UTC</text>
+          </g>
+          <circle class="led" cx="500" cy="402" r="7" fill="#fff"/>
+          </svg>`;
+            fs.mkdirSync('dist',{recursive:true});
+            fs.writeFileSync('dist/pocket-console.svg',svg);
+          }
+          generate().catch(e=>{console.error(e);process.exitCode=1});
+          NODE
+
       - name: Publish animation
         uses: crazy-max/ghaction-github-pages@v4
         with:
