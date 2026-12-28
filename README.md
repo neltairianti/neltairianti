@@ -1,6 +1,6 @@
 <!-- Soft pink × baby blue profile for neltairianti -->
 <p align="center">
-  <img src="./assets/orbit.svg" width="100%" alt="Nelta Irianti — Full-Stack Developer. Animated pastel illustration of a hijab-wearing astronaut coding among pastel planets." />
+  <img src="./assets/retro-desktop.svg" width="100%" alt="Nelta Irianti — Full-Stack Developer. Retro desktop with a waving chibi in a blue hijab." />
 </p>
 
 <p align="center">
