@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="332" viewBox="0 0 960 332" role="img" aria-labelledby="title desc">
+<title id="title">Hi, I'm Nelta Irianti — Full-Stack Developer</title>
+<desc id="desc">A soft pink and baby blue banner with a girl coding at her laptop, floating clouds, twinkling stars and a warm cup of coffee.</desc>
+<defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff5fa"/><stop offset=".48" stop-color="#f0e7fc"/><stop offset="1" stop-color="#d4eafa"/></linearGradient>
+  <linearGradient id="laptop" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f9d5e4"/><stop offset="1" stop-color="#e5b8d5"/></linearGradient>
+  <linearGradient id="shirt" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#e4f2ff"/><stop offset="1" stop-color="#adcfe9"/></linearGradient>
+  <linearGradient id="hair" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#967088"/><stop offset="1" stop-color="#654d70"/></linearGradient>
+  <clipPath id="frame"><rect x="1" y="1" width="958" height="330" rx="25"/></clipPath>
+  <style>
+    .float{animation:float 5s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+    .float2{animation:float 6.5s ease-in-out -2s infinite;transform-box:fill-box;transform-origin:center}
+    .star{animation:shine 2.8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+    .delay{animation-delay:-1.35s}
+    .slow{animation-duration:4s;animation-delay:-2s}
+    .steam{animation:steam 3s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+    .steam2{animation-delay:-1.4s}
+    .eyes{animation:blink 6s infinite;transform-box:fill-box;transform-origin:center}
+    @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+    @keyframes shine{0%,100%{opacity:.65;transform:scale(.88)}50%{opacity:1;transform:scale(1.16)}}
+    @keyframes steam{0%{opacity:0;transform:translateY(5px)}35%{opacity:.85}100%{opacity:0;transform:translateY(-13px)}}
+    @keyframes blink{0%,45%,49%,100%{transform:scaleY(1)}47%{transform:scaleY(.12)}}
+    @media(prefers-reduced-motion:reduce){.float,.float2,.star,.steam,.eyes{animation:none}}
+  </style>
+</defs>
+<g clip-path="url(#frame)">
+  <rect width="960" height="332" fill="url(#sky)"/>
+  <circle cx="65" cy="-13" r="143" fill="#fff" opacity=".25"/>
+  <circle cx="944" cy="329" r="166" fill="#f9d9ef" opacity=".6"/>
+  <circle cx="720" cy="165" r="136" fill="#fff" opacity=".48"/>
+  <circle cx="720" cy="165" r="123" fill="none" stroke="#fff" stroke-width="1.6" stroke-dasharray="4 8" opacity=".9"/>
+  <path d="M0 295 Q145 260 286 305T570 306T960 284V332H0Z" fill="#fff" opacity=".48"/>
+  <g fill="#fff" opacity=".78" class="float">
+    <path d="M565 78a19 19 0 0 1 26-15A29 29 0 0 1 643 73a19 19 0 0 1 29 16H565a7 7 0 0 1 0-11Z"/>
+    <path d="M833 54a14 14 0 0 1 19-12 22 22 0 0 1 41 9 16 16 0 0 1 24 12h-84a5 5 0 0 1 0-9Z"/>
+  </g>
+  <g fill="#fff" opacity=".78" class="float2"><path d="M834 222a18 18 0 0 1 24-14 28 28 0 0 1 51 10 20 20 0 0 1 31 17H834a7 7 0 0 1 0-13Z"/><path d="M14 283a11 11 0 0 1 15-9 18 18 0 0 1 34 7 13 13 0 0 1 20 11H14a5 5 0 0 1 0-9Z"/></g>
+  <g fill="#cd9fc3">
+    <path class="star" d="M516 48l3.5 9 9 3.5-9 3.5-3.5 9-3.5-9-9-3.5 9-3.5Z"/>
+    <path class="star delay" d="M880 120l4 12 12 4-12 4-4 12-4-12-12-4 12-4Z"/>
+    <path class="star slow" d="M558 180l3 8 8 3-8 3-3 8-3-8-8-3 8-3Z"/>
+    <path class="star delay" d="M459 268l2.5 7.5 7.5 2.5-7.5 2.5-2.5 7.5-2.5-7.5-7.5-2.5 7.5-2.5Z"/>
+  </g>
+  <g fill="#fff" opacity=".95"><circle class="star delay" cx="538" cy="112" r="4"/><circle class="star" cx="911" cy="177" r="4.5"/><circle class="star slow" cx="847" cy="92" r="3.5"/><circle class="star" cx="487" cy="211" r="3"/><circle class="star delay" cx="797" cy="36" r="3"/></g>
+  <!-- Left: readable developer identity -->
+  <g font-family="Verdana,Arial,sans-serif" fill="#5b4469">
+    <rect x="55" y="39" width="167" height="31" rx="15.5" fill="#fff" opacity=".8" stroke="#e7cce4"/>
+    <path d="M72 50c-5-8-15 0 0 10 15-10 5-18 0-10Z" fill="#d58aab" transform="translate(3 0) scale(.93 1)"/>
+    <text x="87" y="59" font-size="11.5" font-weight="bold" letter-spacing="1.5">HELLO, I'M</text>
+    <text x="53" y="126" font-size="49" font-weight="bold" letter-spacing="-2">Nelta Irianti</text>
+    <text x="57" y="164" font-size="24" fill="#815d89" font-weight="bold">Full-Stack Developer</text>
+    <rect x="57" y="184" rx="2" width="76" height="4" fill="#dca7c8"/>
+    <text x="57" y="220" font-size="15.5" fill="#6d5778">Turning ideas into useful web experiences.</text>
+    <g font-size="12.5" font-weight="bold">
+      <rect x="57" y="244" width="98" height="28" rx="14" fill="#f5d0e0"/><text x="106" y="262" text-anchor="middle" fill="#754b70">Laravel</text>
+      <rect x="165" y="244" width="98" height="28" rx="14" fill="#d4e7fb"/><text x="214" y="262" text-anchor="middle" fill="#52678a">Next.js</text>
+      <rect x="273" y="244" width="119" height="28" rx="14" fill="#e5d6f5"/><text x="332.5" y="262" text-anchor="middle" fill="#6a5586">Keep learning</text>
+    </g>
+  </g>
+  <!-- Right: original cozy coding illustration -->
+  <g transform="translate(605 13)">
+    <ellipse cx="125" cy="289" rx="150" ry="16" fill="#7f679d" opacity=".12"/>
+    <path d="M35 257Q15 230 35 178Q45 151 67 151h106q30 0 40 34l13 71Z" fill="#f2cbdf" stroke="#d9b6cf" stroke-width="2"/>
+    <!-- hair behind shoulders -->
+    <path d="M68 165Q49 146 49 102Q49 45 100 36Q153 23 180 62Q201 88 192 133Q187 162 205 190Q158 215 81 199Q64 185 68 165Z" fill="url(#hair)"/>
+    <!-- cardigan and collar -->
+    <path d="M52 232Q51 187 76 169L101 158H145L174 170Q198 187 199 231V256H52Z" fill="url(#shirt)" stroke="#9abae0" stroke-width="1.5"/>
+    <path d="M107 159L123 184L142 159L154 166L141 187L124 184L104 188L94 169Z" fill="#f8f4fc"/>
+    <path d="M124 184V243" stroke="#91b1d6" stroke-width="1.5"/>
+    <path d="M93 161Q85 176 80 196" fill="none" stroke="#a5c3e4" stroke-width="2"/>
+    <path d="M155 161Q168 174 174 194" fill="none" stroke="#a5c3e4" stroke-width="2"/>
+    <!-- neck and face -->
+    <path d="M106 141h31v24q-14 20-31 0Z" fill="#f5c9b8"/>
+    <ellipse cx="69" cy="115" rx="9" ry="13" fill="#f7cdbb"/>
+    <ellipse cx="176" cy="115" rx="9" ry="13" fill="#f7cdbb"/>
+    <path d="M71 84Q78 61 119 60Q164 61 174 85L171 125Q170 155 123 162Q78 153 73 126Z" fill="#ffe0cf"/>
+    <path d="M64 95Q61 42 114 40Q171 31 184 79Q162 81 153 69Q136 97 87 94L79 116Q69 110 64 95Z" fill="url(#hair)"/>
+    <path d="M151 68Q162 84 177 86L175 122Q181 119 185 103Q188 92 183 76Z" fill="#72546f"/>
+    <path d="M79 77Q97 49 130 52" fill="none" stroke="#ba93a6" stroke-width="3" stroke-linecap="round" opacity=".65"/>
+    <!-- blush, eyes, and smile -->
+    <ellipse cx="91" cy="129" rx="9" ry="5" fill="#f6a5b5" opacity=".62"/>
+    <ellipse cx="155" cy="129" rx="9" ry="5" fill="#f6a5b5" opacity=".62"/>
+    <g class="eyes" fill="#5a4668"><ellipse cx="103" cy="115" rx="4.5" ry="6.2"/><ellipse cx="143" cy="115" rx="4.5" ry="6.2"/><circle cx="104.3" cy="113" r="1.3" fill="white"/><circle cx="144.3" cy="113" r="1.3" fill="white"/></g>
+    <path d="M118 135q5 5 10 0" stroke="#a86685" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+    <!-- pastel headphones -->
+    <path d="M62 105Q51 43 116 34Q187 27 190 105" fill="none" stroke="#f8d7e6" stroke-width="11" stroke-linecap="round"/>
+    <path d="M62 105Q51 43 116 34Q187 27 190 105" fill="none" stroke="#d69ab8" stroke-width="2.3" stroke-linecap="round"/>
+    <rect x="52" y="93" width="22" height="42" rx="11" fill="#e9acd0" stroke="#c78fb2" stroke-width="1.5"/>
+    <rect x="174" y="93" width="22" height="42" rx="11" fill="#e9acd0" stroke="#c78fb2" stroke-width="1.5"/>
+    <rect x="57" y="98" width="10" height="32" rx="5" fill="#f8d5e4"/>
+    <rect x="181" y="98" width="10" height="32" rx="5" fill="#f8d5e4"/>
+    <!-- hands and desk -->
+    <path d="M56 214Q70 215 92 232" fill="none" stroke="#b2cfe8" stroke-width="18" stroke-linecap="round"/>
+    <path d="M195 214Q183 215 160 232" fill="none" stroke="#b2cfe8" stroke-width="18" stroke-linecap="round"/>
+    <ellipse cx="91" cy="232" rx="12" ry="8" fill="#ffe0cf"/>
+    <ellipse cx="161" cy="232" rx="12" ry="8" fill="#ffe0cf"/>
+    <rect x="-23" y="263" width="302" height="17" rx="8.5" fill="#fdf8fc" stroke="#e6c8e1" stroke-width="1.5"/>
+    <rect x="-11" y="280" width="276" height="6" rx="3" fill="#c7b3da"/>
+    <!-- laptop -->
+    <g>
+      <rect x="62" y="188" width="142" height="77" rx="9" fill="url(#laptop)" stroke="#bc8bad" stroke-width="1.6"/>
+      <rect x="67" y="193" width="132" height="67" rx="6" fill="none" stroke="#fff" opacity=".55"/>
+      <path d="M133 222c-10-13-25 4 0 20 25-16 10-33 0-20Z" fill="#fff7fd"/>
+      <rect x="51" y="261" width="163" height="7" rx="3.5" fill="#c9a0ca"/>
+    </g>
+    <!-- mug, steam and flower -->
+    <path d="M226 242h29v7q0 14-14 14t-15-14Z" fill="#f2c4db" stroke="#d49dbd" stroke-width="1.5"/>
+    <path d="M254 245h5a7 7 0 0 1 0 13h-5" fill="none" stroke="#d49dbd" stroke-width="3"/>
+    <ellipse cx="240.5" cy="242" rx="14.5" ry="3" fill="#bf8f9c"/>
+    <g stroke="#fff" stroke-width="2" stroke-linecap="round" fill="none"><path class="steam" d="M236 234q-6-7 0-15"/><path class="steam steam2" d="M246 234q6-7 0-15"/></g>
+    <path d="M2 244v-14M2 237q-13-4-12-12 10 0 12 12M2 238q13-4 12-12-10 0-12 12" stroke="#74a9ad" stroke-width="2" stroke-linecap="round" fill="#afd8c9"/>
+    <path d="M2 226c-8 0-10-9-3-12-4-8 6-13 10-5 8-4 13 6 5 10 4 8-5 13-10 6Z" fill="#f1b3cc"/>
+    <circle cx="5" cy="218" r="4" fill="#f8dfa4"/>
+    <path d="M-11 243h26l-4 18H-7Z" fill="#d7cff0" stroke="#b8a8db"/>
+  </g>
+  <!-- Floating mini code bubble -->
+  <g class="float2">
+    <rect x="800" y="86" width="66" height="39" rx="11" fill="#fff9ff" stroke="#e0c8e4"/>
+    <text x="833" y="111" fill="#a080b3" font-size="18" font-family="monospace" text-anchor="middle" font-weight="bold">&lt;/&gt;</text>
+  </g>
+</g>
+<rect x="1" y="1" width="958" height="330" rx="25" fill="none" stroke="#e2c9e6" stroke-width="1.5"/>
+</svg>
