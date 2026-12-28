@@ -25,7 +25,7 @@ from frontend interfaces to backend features.
 ---
 
 <p align="center">
-  <img src="./assets/pixel-keyboard.svg" width="510" alt="Tech Stack — PHP, Laravel, MySQL, React, Next.js and Docker on a pastel keyboard" />
+  <img src="./assets/pixel-keyboard.svg" width="340" alt="Tech Stack — PHP, Laravel, MySQL, React, Next.js and Docker on a pastel keyboard" />
 </p>
 
 <p align="center"><strong>Backend &amp; database</strong></p>
@@ -97,5 +97,5 @@ from frontend interfaces to backend features.
 <h2 align="center">⭐ My GitHub activity</h2>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/neltairianti/neltairianti/output/pocket-console.svg" width="100%" alt="Pocket Console — GitHub contributions and streaks since 2024, with a 26-week activity graph" />
+  <img src="https://raw.githubusercontent.com/neltairianti/neltairianti/output/pocket-console.svg" width="80%" alt="Pocket Console — GitHub contributions and streaks since 2024, with a 26-week activity graph" />
 </p>
