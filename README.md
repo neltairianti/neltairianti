@@ -99,17 +99,3 @@ from frontend interfaces to backend features.
 <p align="center">
   <img src="https://raw.githubusercontent.com/neltairianti/neltairianti/output/pocket-console.svg" width="100%" alt="Pocket Console — GitHub contributions and streaks since 2024, with a 26-week activity graph" />
 </p>
-
----
-
-<p align="center">
-  <strong>Thanks for stopping by! ♡</strong><br />
-  <sub>Made with love, coffee, and code.</sub><br /><br />
-  <a href="https://neltairianti.github.io/portofolio/#intro">Portfolio</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/neltairianti">GitHub</a>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F8C8DC,48:E7D8F5,100:BFDDF6&height=95&section=footer" width="100%" alt="Soft pink and baby blue wave footer" />
-</p>
