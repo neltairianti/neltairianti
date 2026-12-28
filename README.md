@@ -24,7 +24,9 @@ from frontend interfaces to backend features.
 
 ---
 
-<img src="./assets/bubbles.svg" width="100%" alt="Tech stack — Laravel, React, Next.js, Go, Docker and MySQL" />
+<p align="center">
+  <img src="./assets/pixel-keyboard.svg" width="510" alt="Tech Stack — PHP, Laravel, MySQL, React, Next.js and Docker on a pastel keyboard" />
+</p>
 
 <p align="center"><strong>Backend &amp; database</strong></p>
 
@@ -32,6 +34,7 @@ from frontend interfaces to backend features.
   <img src="https://img.shields.io/badge/PHP-E8DDF7?style=flat-square&logo=php&logoColor=715C8D" alt="PHP" />
   <img src="https://img.shields.io/badge/Laravel-F9D4E4?style=flat-square&logo=laravel&logoColor=8E4E70" alt="Laravel" />
   <img src="https://img.shields.io/badge/MySQL-D7EAFB?style=flat-square&logo=mysql&logoColor=4A7295" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Go-D7EAFB?style=flat-square&logo=go&logoColor=4A7295" alt="Go" />
   <img src="https://img.shields.io/badge/Filament-E8DDF7?style=flat-square&logo=laravel&logoColor=715C8D" alt="Filament" />
 </p>
 
